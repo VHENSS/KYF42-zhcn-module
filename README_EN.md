@@ -15,7 +15,7 @@ See `README.md` (Chinese) for details, hashes, installation, security and limita
 
 ## Optional enhanced release (L4 + 35Garaho, third-party)
 
-- Release [`v1-enhanced`](https://github.com/VHENSS/KYF42-zhcn-module/releases/tag/v1-enhanced): `KYF42-zhcn-V1-full-35garaho-module.zip`, 19,411,826 bytes, SHA-256 `4c88d432a8e8371b8f179266147bb30dce337a0c1915a8c9d816b53501a00ff0`.
+- Release [`v1-enhanced`](https://github.com/VHENSS/KYF42-zhcn-module/releases/tag/v1-enhanced): `KYF42-zhcn-V1-full-35garaho-module.zip`, 19,411,826 bytes, SHA-256 `59ecbed99aac92cba36689e48ac90d13abb669c2406b6cb232dd69e0adb2ae6c`.
 - Identical to L4 except `module.prop`, `README.md`, and the byte-identical `system/product/app/35Garaho/35Garaho.apk` (original signature unchanged). Same module ID `kyf42_zhcn_v4`, `version=V1-35Garaho`, `versionCode=6`.
 - 35Garaho is a third-party launcher requesting INTERNET, approximate location, calendar, overlay, `WRITE_SETTINGS`, `REQUEST_DELETE_PACKAGES`, Bluetooth/Wi-Fi and other permissions; it is not covered by the main modules' safety audit. It is **not set as default home**, not pre-granted and not auto-started; stock AfpHome is kept.
 - Offline validation: 114/114 PASS (`docs/validation-enhanced.md`). Not yet fully tested on a real device.

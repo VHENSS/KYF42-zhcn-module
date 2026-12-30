@@ -1,10 +1,10 @@
 # KYF42 完整增强版（内置 35Garaho）离线校验报告
 
-- 生成时间：2026-12-30 15:22:00 JST
+- 生成时间：2026-12-30 15:24:52 JST
 - 结果：**114/114 PASS**
 - 增强版 zip：`out/modules-enhanced/KYF42-zhcn-V1-full-35garaho-module.zip`
 - 增强版大小：19,411,826 B
-- 增强版 SHA-256：`4c88d432a8e8371b8f179266147bb30dce337a0c1915a8c9d816b53501a00ff0`
+- 增强版 SHA-256：`59ecbed99aac92cba36689e48ac90d13abb669c2406b6cb232dd69e0adb2ae6c`
 - 基础 L4 zip：`out/modules-v4/KYF42-zhcn-V1-full-module.zip`（SHA-256 `f04025d13462398c4471dbf8b97516d1f92713aed55530bde7e3033ab813b2f3`）
 - 35Garaho APK：`inputs/35Garaho.apk`（SHA-256 `4b475f4a31409f1861f16264a8eb31cc92d7eaa6021a2e2d0821a8d4d25dbcc8`，原签名 `504e5c8ed2d10426…`）
 
@@ -56,7 +56,7 @@
 | `main.full.no_35garaho` | PASS |  |
 | `enhanced.exists` | PASS |  |
 | `enhanced.size_matches_build_json` | PASS | 19411826 vs 19411826 |
-| `enhanced.sha_matches_build_json` | PASS | 4c88d432a8e8371b8f179266147bb30dce337a0c1915a8c9d816b53501a00ff0 |
+| `enhanced.sha_matches_build_json` | PASS | 59ecbed99aac92cba36689e48ac90d13abb669c2406b6cb232dd69e0adb2ae6c |
 | `enhanced.recorded_base_sha` | PASS |  |
 | `enhanced.recorded_garaho_sha` | PASS |  |
 | `enhanced.zip_testzip` | PASS |  |

@@ -28,7 +28,7 @@
 
 | 版本 | 文件 | 字节 | SHA-256 |
 |---|---|---:|---|
-| L4 + 内置 35Garaho（增强版） | `KYF42-zhcn-V1-full-35garaho-module.zip` | 19,411,826 | `4c88d432a8e8371b8f179266147bb30dce337a0c1915a8c9d816b53501a00ff0` |
+| L4 + 内置 35Garaho（增强版） | `KYF42-zhcn-V1-full-35garaho-module.zip` | 19,411,826 | `59ecbed99aac92cba36689e48ac90d13abb669c2406b6cb232dd69e0adb2ae6c` |
 
 - 增强版 = **L4 完整模块 + 35Garaho 原 APK**；相对 L4 仅改 `module.prop`、`README.md`，并新增 `system/product/app/35Garaho/35Garaho.apk`（与输入 APK 逐字节一致、原签名未改）。其余 L4 文件逐字节相同。
 - 模块 ID 仍是 `kyf42_zhcn_v4`，`version=V1-35Garaho`、`versionCode=6`；它与 L1–L4 互斥，安装后替换 L4；改装 L4 即移除 35Garaho。

@@ -2,7 +2,7 @@
 
 ## V1-35Garaho（versionCode 6，2026-12-30，可选增强版）
 
-- 新增独立 Release [`v1-enhanced`](https://github.com/VHENSS/KYF42-zhcn-module/releases/tag/v1-enhanced)：`KYF42-zhcn-V1-full-35garaho-module.zip`（19,411,826 B，SHA-256 `4c88d432a8e8371b8f179266147bb30dce337a0c1915a8c9d816b53501a00ff0`）。
+- 新增独立 Release [`v1-enhanced`](https://github.com/VHENSS/KYF42-zhcn-module/releases/tag/v1-enhanced)：`KYF42-zhcn-V1-full-35garaho-module.zip`（19,411,826 B，SHA-256 `59ecbed99aac92cba36689e48ac90d13abb669c2406b6cb232dd69e0adb2ae6c`）。
 - 内容 = L4 完整模块 + 原样内置 35Garaho APK；相对 L4 仅改 `module.prop`/`README.md` 并新增 `system/product/app/35Garaho/35Garaho.apk`（原 APK 逐字节一致、原签名未改）。
 - 模块 ID 仍为 `kyf42_zhcn_v4`，与 L1–L4 互斥；不设默认桌面、不预授权、不自动启动，保留原厂 AfpHome。
 - **增强版不属于安全主模块**：35Garaho 是第三方应用，申请 INTERNET/粗略定位/日历/悬浮窗/WRITE_SETTINGS/REQUEST_DELETE_PACKAGES 等权限，代码含天气接口；使用前请自行评估。

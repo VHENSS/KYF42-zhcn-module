@@ -1,12 +1,12 @@
 # KYF42 中文 · 完整增强版（内置 35Garaho）
 
-> 版本：**V1-35Garaho**（versionCode 6）　作者：**VHENSS&大肥鱼**　离线构建时间：2026-12-30T06:21:27Z
+> 版本：**V1-35Garaho**（versionCode 6）　作者：**VHENSS&大肥鱼**　离线构建时间：2026-12-30T06:24:52Z
 
 ## 文件
 
 | 文件 | 大小（字节） | SHA-256 |
 |---|---:|---|
-| [`KYF42-zhcn-V1-full-35garaho-module.zip`](</Users/vhenss/Downloads/kyf42_full3814kaihatsu/35Garaho-work/out/modules-enhanced/KYF42-zhcn-V1-full-35garaho-module.zip>) | 19,411,826 | `4c88d432a8e8371b8f179266147bb30dce337a0c1915a8c9d816b53501a00ff0` |
+| [`KYF42-zhcn-V1-full-35garaho-module.zip`](</Users/vhenss/Downloads/kyf42_full3814kaihatsu/35Garaho-work/out/modules-enhanced/KYF42-zhcn-V1-full-35garaho-module.zip>) | 19,411,826 | `59ecbed99aac92cba36689e48ac90d13abb669c2406b6cb232dd69e0adb2ae6c` |
 
 - 基础：第 4 层完整模块（`f04025d13462398c4471dbf8b97516d1f92713aed55530bde7e3033ab813b2f3`，13,935,087 B）
 - 新增：`system/product/app/35Garaho/35Garaho.apk`（SHA-256 `4b475f4a31409f1861f16264a8eb31cc92d7eaa6021a2e2d0821a8d4d25dbcc8`，原签名未改）

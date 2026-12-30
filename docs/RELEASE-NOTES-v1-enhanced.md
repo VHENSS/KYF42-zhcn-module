@@ -6,9 +6,9 @@
 
 | 文件 | 大小 | SHA-256 |
 |---|---:|---|
-| `KYF42-zhcn-V1-full-35garaho-module.zip` | 19,411,826 B | `4c88d432a8e8371b8f179266147bb30dce337a0c1915a8c9d816b53501a00ff0` |
+| `KYF42-zhcn-V1-full-35garaho-module.zip` | 19,411,826 B | `59ecbed99aac92cba36689e48ac90d13abb669c2406b6cb232dd69e0adb2ae6c` |
 
-Release 同时提供 `README-增强版.md`、`validation-enhanced.md`、`SHA256SUMS`。下载后请核对 SHA-256：
+Release 同时提供 `README-enhanced.md`、`validation-enhanced.md`、`SHA256SUMS`。下载后请核对 SHA-256：
 
 ```bash
 shasum -a 256 -c SHA256SUMS
