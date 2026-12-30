@@ -2,7 +2,7 @@
 
 > 作者：**VHENSS&大肥鱼**　版本：**V1**（versionCode 5）　模块 ID：`kyf42_zhcn_v4`
 
-适用于 **KYF42**（京瓷安卓按键机，测试固件 `1.141PR.0140.a`，Android 10，Magisk 31.1）。本仓库只包含**模块相关文件**：四个主模块 zip、APN 源文件、文档、审计/校验工具、helper 源码和几个简单 adb 批处理脚本。**不包含**任何系统镜像、root 镜像、固件、EDL 备份或第三方桌面 APK。
+适用于 **KYF42**（京瓷安卓按键机，测试固件 `1.141PR.0140.a`，Android 10，Magisk 31.1）。本仓库 `main` 分支包含**模块相关文件**：四个安全主模块 zip、APN 源文件、文档、审计/校验工具、helper 源码和几个简单 adb 批处理脚本。**安全主模块（L1–L4）不含任何第三方 APK**；另有独立 Release [`v1-enhanced`](https://github.com/VHENSS/KYF42-zhcn-module/releases/tag/v1-enhanced) 提供“L4 + 内置第三方 35Garaho”的增强版 zip（不在 `main` 分支、**不属于安全主模块声明**，详见下文）。本仓库不包含任何系统镜像、root 镜像、固件或 EDL 备份。
 
 > 非官方项目，与 KYOCERA / au 等权利人无关联；仅供个人学习、备份与互操作使用。使用前请阅读 [安全与隐私](#安全与隐私) 与 [NOTICE](NOTICE.md)。
 
@@ -22,6 +22,20 @@
 
 四层共用同一模块 ID，**只能安装一个**；安装另一层会替换当前层。
 
+### 完整增强版（内置 35Garaho，可选，非安全主模块）
+
+> GitHub Release：[`v1-enhanced`](https://github.com/VHENSS/KYF42-zhcn-module/releases/tag/v1-enhanced)。该版本**仅**在 Release 附件中提供，不放进 `main` 分支 `modules/`，也不属于 L1–L4 安全主模块。
+
+| 版本 | 文件 | 字节 | SHA-256 |
+|---|---|---:|---|
+| L4 + 内置 35Garaho（增强版） | `KYF42-zhcn-V1-full-35garaho-module.zip` | 19,411,826 | `4c88d432a8e8371b8f179266147bb30dce337a0c1915a8c9d816b53501a00ff0` |
+
+- 增强版 = **L4 完整模块 + 35Garaho 原 APK**；相对 L4 仅改 `module.prop`、`README.md`，并新增 `system/product/app/35Garaho/35Garaho.apk`（与输入 APK 逐字节一致、原签名未改）。其余 L4 文件逐字节相同。
+- 模块 ID 仍是 `kyf42_zhcn_v4`，`version=V1-35Garaho`、`versionCode=6`；它与 L1–L4 互斥，安装后替换 L4；改装 L4 即移除 35Garaho。
+- **不设默认桌面、不预授权、不自动启动**；原厂 AfpHome 保留，按 Home 键或到“默认应用→主屏幕应用”里自行选择。
+- **⚠️ 35Garaho 是第三方应用**，申请 INTERNET、粗略定位、读取日历、悬浮窗、`WRITE_SETTINGS`、`REQUEST_DELETE_PACKAGES`、蓝牙/Wi-Fi、设备管理器接收器等权限，代码内含天气接口。使用即表示你自行评估并承担其行为与许可风险；不需要第三方应用请用 L4。
+- 增强版离线校验 **114/114 PASS**（[`docs/validation-enhanced.md`](docs/validation-enhanced.md)）；**尚未在真机完整测试**，请自行决定是否安装。
+
 ## 四层功能
 
 | 内容 | L1 仅汉化 | L2 汉化+精简 | L3 汉化+精简+APN | L4 完整（原厂桌面） |
@@ -38,6 +52,13 @@
 - 汉化：105 个包，每包含 `zh-rCN / zh-rTW / zh-rHK / zh-rMO` 四套资源；四地区逐包条目数量一致，合计各 46,051 个 locale 资源条目。语言选择器六项：日本語 / 简体中文（中国大陆）/ 繁體中文（中國台灣）/ 繁體中文（中國香港）/ 繁體中文（中國澳門）/ English。
 - 精简：隐藏 AfpHome 的 01 au Smart Pass / 02 My au / 03 au PAY 入口、NFP 的 au ID 入口；安全文件夹只留「灾害预警」「数据备份与恢复」；自动停用核心 10 个 au 包，记录到 `/data/adb/kyf42_debloat_disabled.txt`。卸载模块、切到 L1、或创建 `/data/adb/kyf42_debloat_off` 后重启都会恢复。可选组 9 包默认不动，见 [`adb-scripts/`](adb-scripts/README.txt)。
 - L4 保留原厂 AfpHome 桌面，只增加壁纸 RRO 与开机/关机动画。
+
+## ＋メッセージ(SMS) 为什么没有翻译
+
+- `＋メッセージ(SMS)` 就是 KYF42 自带的**短信/彩信应用**（包名 `com.kddi.android.cmail`，APK 名 `PlusMessage.apk`，界面里常称 PlusMessage）。
+- 它显示在官方「電話・メール」菜单/应用列表里的名称，来自 APK Manifest 的 `<application android:label="＋メッセージ(SMS)">`。这是**写死的字面量**，不是 `@string/app_name` 之类的字符串资源引用；APK 中虽然存在可翻译的 `string/app_name`（`+Message` / `＋メッセージ`），但 Manifest 没有引用它。
+- RRO 只能覆盖目标应用的**资源**（如 `string/app_name`、布局、颜色），**不能修改 Manifest 属性里的字面量标签**。因此现有 RRO 已把 `string/app_name` 译为“信息/資訊”，界面内文也已汉化，但桌面入口/应用信息里仍会显示日文 `＋メッセージ(SMS)`——这不是模块漏翻，也不是资源名写错，而是 RRO 机制本身做不到。
+- 要改这个名称，只能修改 `PlusMessage.apk` 的 Manifest 并**重新签名**，再用 Magisk 覆盖系统 APK。重签会改变系统应用签名，可能影响该应用自身的签名权限、数据/KeyStore 与后续系统更新兼容性；为保持系统 APK 原签名、避免数据与兼容风险，**本模块不修改、不重签任何系统 APK**，这个名称保持原样。界面里其他能由资源翻译的文字仍正常汉化。
 
 ## 强化 APN 库（完全走 Android 原生逻辑）
 
@@ -56,7 +77,7 @@
 
 主模块（L1–L4）经静态安全审计 **147/147 PASS**（[`SECURITY-AUDIT.md`](SECURITY-AUDIT.md)，可复现脚本 [`source/tools/audit_module_v1.py`](source/tools/audit_module_v1.py)）：
 
-- **不含第三方 APK**：35Garaho 已移出主模块；主模块只有自建 helper（`org.kyf42.locale`、`org.kyf42.safetyfolder`）和纯资源 RRO。
+- **不含第三方 APK**：35Garaho 已移出主模块；主模块只有自建 helper（`org.kyf42.locale`、`org.kyf42.safetyfolder`）和纯资源 RRO。独立 Release 的“完整增强版”内置 35Garaho，**不属于**本安全声明，详见 [`NOTICE.md`](NOTICE.md)。
 - **APK 权限**：L4 共 112 个 APK，其中 110 个是纯资源 RRO（无 `classes.dex`、无权限）；`org.kyf42.safetyfolder` 无权限；`org.kyf42.locale` 仅 `CHANGE_CONFIGURATION`、`WRITE_SETTINGS`（切换系统语言所需）。**没有任何 INTERNET / 短信 / 联系人 / 通话记录 / 定位 / 相机 / 麦克风 / 存储权限**。
 - **脚本不联网**：无 `curl/wget/nc/ssh`、无 URL、无下载/上传；无原生库、无 Zygisk/LSPosed。
 - **不收集/不读取用户信息**：不读 logcat、不读 SIM 运营商代码、不读 IMSI/ICCID/手机号/短信/通话/联系人；`service.sh` 只读取包启用状态/记录用于精简停用与恢复，处理完退出、不常驻。
@@ -98,7 +119,9 @@
 
 ## 可选：35Garaho 第三方桌面
 
-主模块**不包含** 35Garaho（ZESLauncher）。它申请 INTERNET、定位、日历、悬浮窗、`WRITE_SETTINGS`、`REQUEST_DELETE_PACKAGES`、设备管理器等权限，代码内包含天气接口（open-meteo、openweathermap、seniverse、JMA）。这不属于“不联网、不读隐私”的主模块范围，因此本仓库不提供也不打包它。需要的人请自行从合法来源获取并作为普通 App 评估安装；原厂 AfpHome 始终保留。
+主模块（L1–L4）**不包含** 35Garaho（ZESLauncher）。它申请 INTERNET、定位、日历、悬浮窗、`WRITE_SETTINGS`、`REQUEST_DELETE_PACKAGES`、设备管理器等权限，代码内包含天气接口（open-meteo、openweathermap、seniverse、JMA）。这不属于“不联网、不读隐私”的主模块范围。
+
+如确实需要内置 35Garaho，可在独立 Release [`v1-enhanced`](https://github.com/VHENSS/KYF42-zhcn-module/releases/tag/v1-enhanced) 下载“完整增强版”（L4 + 原样内置的 35Garaho：不设默认桌面、不预授权、不自动启动，原厂 AfpHome 保留）。该增强版是明确标注的可选第三方合集，**不属于 L1–L4 安全主模块**；35Garaho 的权利与许可归原作者，原 APK 未修改，详见 [`NOTICE.md`](NOTICE.md)。原厂 AfpHome 始终保留。
 
 ## 仓库内容（仅模块相关）
 
@@ -114,7 +137,7 @@ LICENSE           原创代码 MIT（素材范围见 NOTICE）
 CHANGELOG.md      V1 变更
 ```
 
-**不包含**：`system.img`、`product.img`、`boot`/`recovery`/Magisk root 镜像、原厂固件/OTA、EDL 整盘备份、`35Garaho.apk`、旧 v3 镜像/工具包、任何用户数据。
+**不包含**：`system.img`、`product.img`、`boot`/`recovery`/Magisk root 镜像、原厂固件/OTA、EDL 整盘备份、旧 v3 镜像/工具包、任何用户数据。`main` 分支不存放 `35Garaho.apk`；只有明确标注的增强版 Release 附件中包含原样打包的 `35Garaho.apk`。
 
 ## 许可与声明
 

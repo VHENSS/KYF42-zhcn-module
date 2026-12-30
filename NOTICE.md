@@ -15,9 +15,10 @@ KYF42 中文 V1 四层 Magisk 模块是非官方个人项目，与 KYOCERA Corpo
 - APN 列表中的 `user`/`password` 是运营商公开接入点参数，不是用户个人凭据；本仓库不包含任何用户 SIM/账号/位置/通信数据。
 - APN 仅解决数据接入点；不保证所有运营商在所有频段/VoLTE/IMS/5G 下可用。
 
-## 第三方应用（未包含在主仓库）
+## 第三方应用（主模块未包含；增强版 Release 按需附带）
 
-- **35Garaho（ZESLauncher）** 是第三方应用，签名显示 `CN=ZESLauncher, OU=OpenSource, O=ZESLauncher, C=CN`，代码内含 Apache 2.0 等开源声明。主模块已移出；本仓库不包含它，也不对其权限/联网行为/许可负责。若你自行安装，请当作普通第三方 App 评估。
+- **35Garaho（ZESLauncher）** 是第三方应用，包名 `zes.grh`，签名显示 `CN=ZESLauncher, OU=OpenSource, O=ZESLauncher, C=CN`，代码内含 Apache 2.0 等开源声明；其代码、资源、商标与许可归原作者/权利人所有。主模块 L1–L4 已移出它，`main` 分支不存放该 APK。独立 Release [`v1-enhanced`](https://github.com/VHENSS/KYF42-zhcn-module/releases/tag/v1-enhanced) 提供“L4 + 原样内置 35Garaho APK”的完整增强版，供明确知情的用户选用；APK 未修改、未重签，其权限/联网行为/许可由 35Garaho 自身决定，本项目不为其背书，也不对其行为负责。
+- 再分发或商用 35Garaho 前，请自行核对原作者仓库的许可证与署名要求；如权利人提出异议，将停止在 Release 中附带并从后续版本移除。
 - AOSP、LineageOS 等名称仅用于说明数据来源与致谢，不表示其对本项目背书。
 
 ## 许可范围
