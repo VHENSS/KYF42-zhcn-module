@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">安全</string>
+    <string name="folder_title">安全</string>
+    <string name="item_disaster">灾害预警</string>
+    <string name="item_backup">数据备份与恢复</string>
+    <string name="app_not_found">应用未安装</string>
+</resources>

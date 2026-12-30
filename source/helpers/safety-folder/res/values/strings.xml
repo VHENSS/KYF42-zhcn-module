@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Security</string>
+    <string name="folder_title">Security</string>
+    <string name="item_disaster">Disaster alerts</string>
+    <string name="item_backup">Data backup &amp; restore</string>
+    <string name="app_not_found">App not available</string>
+</resources>

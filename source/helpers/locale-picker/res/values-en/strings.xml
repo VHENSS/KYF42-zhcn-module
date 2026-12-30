@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Language</string>
+    <string name="title">Language</string>
+    <string name="selected">Selected</string>
+    <string name="hint">Up/Down to select, Center to confirm\n1–6 to switch directly</string>
+    <string name="toast_changed">Language changed</string>
+    <string name="toast_same">Already selected</string>
+    <string name="toast_failed">Could not change language</string>
+</resources>

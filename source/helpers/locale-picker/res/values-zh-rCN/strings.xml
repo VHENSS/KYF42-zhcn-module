@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">语言</string>
+    <string name="title">语言</string>
+    <string name="selected">当前</string>
+    <string name="hint">上下键选择，确认键切换\n数字键 1–6 直接切换</string>
+    <string name="toast_changed">语言已切换</string>
+    <string name="toast_same">已是当前语言</string>
+    <string name="toast_failed">语言切换失败</string>
+</resources>

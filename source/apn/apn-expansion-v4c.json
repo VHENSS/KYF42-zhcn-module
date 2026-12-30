@@ -1,0 +1,988 @@
+{
+ "generated": "2026-12-30",
+ "base": {
+  "file": "work/analysis/apn-v4/apns-conf.v4-base112.xml",
+  "sha256": "fa38f77c5bd638e8ac229fb31ca36886599d8a73a4d27c68578a71836dd8b0b3",
+  "entries": 112
+ },
+ "output": {
+  "file": "out/modules-v4/apns-conf.xml",
+  "sha256": "710b7e54982ac61025775159d95e3f479e0fbabcf0827099c2a32ca1ac005cb4",
+  "bytes": 170837,
+  "entries": 821
+ },
+ "sources": [
+  {
+   "id": "aosp-main",
+   "file": "work/analysis/apn-v4/refs/aosp-main-apns-full-conf.xml",
+   "sha256": "9e44015793ec01d0773123103dca19b181fbc5fdd43cfc1b1d5cfacbda622726",
+   "desc": "AOSP main (device/sample et al., fetched 2026-12-30)"
+  },
+  {
+   "id": "lineage-22.1",
+   "file": "work/analysis/apn-v4/refs/lineage-22.1-apns-conf.xml",
+   "sha256": "1a3e233a34b35781e16b989ae9754d2849e1cb77111d69b8552f010e88c4a61b",
+   "desc": "LineageOS 22.1 apns-conf"
+  },
+  {
+   "id": "aosp-15",
+   "file": "work/analysis/apn-v4/refs/aosp-android15-release-apns-full-conf.xml",
+   "sha256": "2bcce09d434f6d166443366026563f4faa4d1631fb9e9609b0ef849eaf085a44",
+   "desc": "AOSP Android 15 release"
+  },
+  {
+   "id": "device-sample-main",
+   "file": "work/analysis/apn-v4/refs/aosp-device-sample-main-apns-full-conf.xml",
+   "sha256": "9e44015793ec01d0773123103dca19b181fbc5fdd43cfc1b1d5cfacbda622726",
+   "desc": "AOSP device/sample main (older copy)"
+  },
+  {
+   "id": "aosp-10",
+   "file": "work/analysis/apn-v4/refs/aosp-android10-release-apns-full-conf.xml",
+   "sha256": "5fa41d5ac57f1dac8b9c72d0180b35395839d74c618b4b8289d1d9b44191addf",
+   "desc": "AOSP Android 10 release"
+  }
+ ],
+ "added_from_refs": 572,
+ "added_aliases_total": 126,
+ "added_curated_total": 11,
+ "added_total": 709,
+ "src_counts": {
+  "aosp-main": 250,
+  "lineage-22.1": 215,
+  "aosp-15": 4,
+  "aosp-10": 103
+ },
+ "skipped_empty_or_xcap_only": {
+  "aosp-main": 39,
+  "lineage-22.1": 10,
+  "aosp-15": 39,
+  "device-sample-main": 39,
+  "aosp-10": 8
+ },
+ "aliases": [
+  {
+   "dst": "440-00",
+   "src": "440-20",
+   "note": "Y!mobile (SoftBank) 440-00",
+   "added": 2
+  },
+  {
+   "dst": "440-21",
+   "src": "440-20",
+   "note": "SoftBank 440-21",
+   "added": 7
+  },
+  {
+   "dst": "441-01",
+   "src": "440-20",
+   "note": "SoftBank 441-01",
+   "added": 7
+  },
+  {
+   "dst": "440-01",
+   "src": "440-51",
+   "note": "KDDI/au 440-01",
+   "added": 11
+  },
+  {
+   "dst": "440-53",
+   "src": "440-51",
+   "note": "au 440-53",
+   "added": 11
+  },
+  {
+   "dst": "450-02",
+   "src": "450-08",
+   "note": "KT 450-02",
+   "added": 6
+  },
+  {
+   "dst": "450-04",
+   "src": "450-08",
+   "note": "KT 450-04",
+   "added": 6
+  },
+  {
+   "dst": "450-07",
+   "src": "450-08",
+   "note": "KT 450-07",
+   "added": 6
+  },
+  {
+   "dst": "450-11",
+   "src": "450-05",
+   "note": "SKT/Tplus 450-11",
+   "added": 5
+  },
+  {
+   "dst": "450-12",
+   "src": "450-05",
+   "note": "SKT 450-12",
+   "added": 6
+  },
+  {
+   "dst": "454-20",
+   "src": "454-00",
+   "note": "CSL/PCCW 454-20",
+   "added": 4
+  },
+  {
+   "dst": "454-29",
+   "src": "454-00",
+   "note": "CSL/PCCW 454-29",
+   "added": 4
+  },
+  {
+   "dst": "455-06",
+   "src": "455-00",
+   "note": "SmarTone Macau 455-06",
+   "added": 5
+  },
+  {
+   "dst": "466-90",
+   "src": "466-89",
+   "note": "T Star 466-90",
+   "added": 9
+  },
+  {
+   "dst": "525-06",
+   "src": "525-05",
+   "note": "StarHub 525-06",
+   "added": 6
+  },
+  {
+   "dst": "525-08",
+   "src": "525-05",
+   "note": "StarHub 525-08",
+   "added": 6
+  },
+  {
+   "dst": "525-07",
+   "src": "525-01",
+   "note": "SingTel 525-07",
+   "added": 3
+  },
+  {
+   "dst": "525-11",
+   "src": "525-03",
+   "note": "M1 525-11",
+   "added": 4
+  },
+  {
+   "dst": "502-150",
+   "src": "502-13",
+   "note": "Tune Talk host Celcom 502-150",
+   "added": 4
+  },
+  {
+   "dst": "502-156",
+   "src": "502-13",
+   "note": "Altel host Celcom 502-156",
+   "added": 4
+  },
+  {
+   "dst": "520-02",
+   "src": "520-15",
+   "note": "NT Mobile 520-02",
+   "added": 5
+  },
+  {
+   "dst": "520-17",
+   "src": "520-15",
+   "note": "NT Mobile 520-17",
+   "added": 5
+  }
+ ],
+ "curated": [
+  {
+   "mcc": "440",
+   "mnc": "20",
+   "carrier": "Y!mobile (plus.acs.jp.v6)",
+   "apn": "plus.acs.jp.v6",
+   "type": "default,ia,mms,supl,hipri",
+   "source": "Y!mobile official APN page (plus.acs.jp.v6, user ym)"
+  },
+  {
+   "mcc": "440",
+   "mnc": "00",
+   "carrier": "Y!mobile (plus.acs.jp.v6, 440-00)",
+   "apn": "plus.acs.jp.v6",
+   "type": "default,ia,mms,supl,hipri",
+   "source": "Y!mobile official APN page + 440-00 alias"
+  },
+  {
+   "mcc": "441",
+   "mnc": "200",
+   "carrier": "Soracom (soracom.io)",
+   "apn": "soracom.io",
+   "type": "default,supl",
+   "source": "Soracom APN settings (soracom.io / sora / sora)"
+  },
+  {
+   "mcc": "440",
+   "mnc": "10",
+   "carrier": "Soracom (soracom.io, 440-10)",
+   "apn": "soracom.io",
+   "type": "default,supl",
+   "source": "Soracom APN settings (soracom.io) + docomo MNC alias"
+  },
+  {
+   "mcc": "525",
+   "mnc": "03",
+   "carrier": "Circles.Life (sunsurf)",
+   "apn": "sunsurf",
+   "type": "default,ia,supl",
+   "source": "Circles.Life official help article (APN sunsurf, MCC 525 MNC 03)"
+  },
+  {
+   "mcc": "525",
+   "mnc": "09",
+   "carrier": "Circles.Life (sunsurf, 525-09)",
+   "apn": "sunsurf",
+   "type": "default,ia,supl",
+   "source": "Circles.Life official help article + MVNO MNC 525-09 alias"
+  },
+  {
+   "mcc": "502",
+   "mnc": "150",
+   "carrier": "Tune Talk (tunetalk)",
+   "apn": "tunetalk",
+   "type": "default,supl",
+   "source": "Tune Talk official network settings (APN tunetalk, PAP)"
+  },
+  {
+   "mcc": "502",
+   "mnc": "13",
+   "carrier": "Tune Talk (tunetalk, host Celcom 502-13)",
+   "apn": "tunetalk",
+   "type": "default,supl",
+   "source": "Tune Talk official network settings + host MNC alias"
+  },
+  {
+   "mcc": "502",
+   "mnc": "19",
+   "carrier": "Tune Talk (tunetalk, host Celcom 502-19)",
+   "apn": "tunetalk",
+   "type": "default,supl",
+   "source": "Tune Talk official network settings + host MNC alias"
+  },
+  {
+   "mcc": "502",
+   "mnc": "10",
+   "carrier": "Tune Talk (tunetalk, 502-10)",
+   "apn": "tunetalk",
+   "type": "default,supl",
+   "source": "Tune Talk official network settings + host MNC alias"
+  },
+  {
+   "mcc": "454",
+   "mnc": "32",
+   "carrier": "HKBN (internet)",
+   "apn": "internet",
+   "type": "default,supl",
+   "source": "HKBN official roaming data SIM APN guide (APN internet; local MNC 454-32)"
+  }
+ ],
+ "regions": [
+  {
+   "mcc": "460",
+   "region": "中国大陆",
+   "entries": 141,
+   "mncs": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "11",
+    "12",
+    "13",
+    "15",
+    "20",
+    "60",
+    "99"
+   ],
+   "added": 78,
+   "carriers": [
+    "APN_NAME_CMMMS",
+    "APN_NAME_CMNET",
+    "APN_NAME_CMWAP",
+    "APN_NAME_CTMMS",
+    "APN_NAME_CTNET",
+    "APN_NAME_CTWAP",
+    "APN_NAME_CUMMS",
+    "APN_NAME_CUNET",
+    "CMCC DM",
+    "CMCC HTTP",
+    "CMCC Internet",
+    "CMCC MMS",
+    "CTEXCEL",
+    "CTExcel",
+    "CTNET",
+    "CTWAP",
+    "China Mobile",
+    "China Mobile (IMS)",
+    "China Telecom",
+    "China Telecomm (IMS)",
+    "China Unicom 3G",
+    "China Unicom wap",
+    "China Union (IMS)",
+    "IMS",
+    "ctlte",
+    "ims",
+    "中国广电 (CBN) IA",
+    "中国广电 (CBN) NET",
+    "中国广电 (CBN) NET IMS",
+    "中国广电 (CBN) NET MMS",
+    "中国电信 (China Telecom) GPRS",
+    "中国电信 (China Telecom) NET",
+    "中国电信 (China Telecom) NET IMS",
+    "中国电信 (China Telecom) SOS",
+    "中国电信 (China Telecom) WAP&MMS",
+    "中国电信彩信 (China Telecom)",
+    "中国移动 (China Mobile) GPRS",
+    "中国移动 (China Mobile) IMS",
+    "中国移动 (China Mobile) MMS",
+    "中国移动 (China Mobile) NET",
+    "中国移动 (China Mobile) WAP",
+    "中国移动彩信 (China Mobile)",
+    "中国联通 (China Unicom) NET",
+    "中国联通 (China Unicom) WAP&MMS",
+    "沃3G连接互联网 (China Unicom)",
+    "沃宽带用户手机上网",
+    "沃宽带用户连接互联网",
+    "联通2GNET上网 (China Unicom)",
+    "联通2g彩信 (China Unicom)",
+    "联通IMS",
+    "联通彩信",
+    "联通彩信 (China Unicom)"
+   ]
+  },
+  {
+   "mcc": "454",
+   "region": "中国香港特别行政区",
+   "entries": 179,
+   "mncs": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "29",
+    "30",
+    "31",
+    "32",
+    "35"
+   ],
+   "added": 173,
+   "carriers": [
+    "1O1O",
+    "1O1O IMS",
+    "1O1O Tethering",
+    "3",
+    "3 HK",
+    "3 HK 2G GPRS",
+    "3 HK 2G MMS",
+    "3 HK LTE",
+    "3 HK Share",
+    "3 IMS",
+    "3 LTE",
+    "3-DB-GPRS",
+    "3-DB-MMS",
+    "3gnet",
+    "3gwap",
+    "CMHK",
+    "CMHK Data",
+    "CMHK IMS",
+    "CMHK MMS",
+    "Global Call",
+    "HK Prepaid",
+    "HKBN",
+    "HKBN (internet)",
+    "HKBN IMS",
+    "HKBN Share",
+    "HKIA-5G Data",
+    "Hutchison HK",
+    "Hutchison HK Share",
+    "IMS",
+    "Mo",
+    "Mo IMS",
+    "Mo Share",
+    "NWMOBILE",
+    "New World",
+    "New World MMS",
+    "New World internet",
+    "PCCW GPRS",
+    "PCCW-HKT",
+    "SCT",
+    "SUN Mobile",
+    "SUN Mobile IMS",
+    "SmarTone",
+    "SmarTone HK",
+    "SmarTone IMS",
+    "Truphone",
+    "Truphone IMS",
+    "Webbing",
+    "csl",
+    "csl IMS",
+    "csl Tethering",
+    "csl prepaid",
+    "one2free",
+    "中国电信香港 CTExcel"
+   ]
+  },
+  {
+   "mcc": "455",
+   "region": "中国澳门特别行政区",
+   "entries": 44,
+   "mncs": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07"
+   ],
+   "added": 38,
+   "carriers": [
+    "3 Macau",
+    "3 Macau IMS",
+    "3MACAU",
+    "CTM",
+    "CTM (Prepaid)",
+    "CTM Data",
+    "CTM Data (Prepaid)",
+    "CTM IMS",
+    "CTM MMS",
+    "Hutchison Macau",
+    "Hutchison Macau MMS",
+    "SmarTone",
+    "SmarTone MMS",
+    "SmarTone Macau",
+    "ims",
+    "中国电信澳门 CTNet (455-02)",
+    "中国电信澳门 CTNet (455-07)",
+    "中国电信澳门 IMS (455-02)",
+    "中国电信澳门 IMS (455-07)",
+    "中国电信澳门 MMS (455-02)",
+    "中国电信澳门 MMS (455-07)"
+   ]
+  },
+  {
+   "mcc": "466",
+   "region": "中国台湾地区",
+   "entries": 60,
+   "mncs": [
+    "01",
+    "02",
+    "05",
+    "88",
+    "89",
+    "90",
+    "92",
+    "93",
+    "97",
+    "99"
+   ],
+   "added": 60,
+   "carriers": [
+    "Internet",
+    "KGT",
+    "KGT MMS",
+    "Mobitai",
+    "Mobitai MMS",
+    "T Star-Internet",
+    "T Star-MMS",
+    "T Star-internet",
+    "Taiwan Mobile MMS",
+    "TransAsia",
+    "TransAsia MMS",
+    "VIBO-vibo",
+    "VIBOONE",
+    "中華電信 (Internet)",
+    "中華電信 (emome)",
+    "中華電信(Chunghwa)",
+    "中華電信(Chunghwa) (IMS)",
+    "中華電信(Chunghwa) (Internet)",
+    "中華電信(Chunghwa) (MMS)",
+    "亞太電信(APT) (IMS)",
+    "亞太電信(APT) (Internet)",
+    "台灣大哥大(TW Mobile) (IMS)",
+    "台灣大哥大(TW Mobile) (Internet)",
+    "台灣大哥大(TW Mobile) (MMS)",
+    "台灣大哥大(TW Mobile) (twm)",
+    "台灣大哥大MMS",
+    "台灣大哥大TS (IMS)",
+    "台灣大哥大TS (Internet)",
+    "台灣大哥大TS (MMS)",
+    "台灣大哥大TWM",
+    "遠傳影音訊息",
+    "遠傳網際網路",
+    "遠傳電信(Far EasTone) (Fetnet01)",
+    "遠傳電信(Far EasTone) (IMS)",
+    "遠傳電信(Far EasTone) (Internet)",
+    "遠傳電信(Far EasTone) (MMS)"
+   ]
+  },
+  {
+   "mcc": "440",
+   "region": "日本",
+   "entries": 132,
+   "mncs": [
+    "00",
+    "01",
+    "03",
+    "10",
+    "11",
+    "13",
+    "20",
+    "21",
+    "50",
+    "51",
+    "52",
+    "53"
+   ],
+   "added": 102,
+   "carriers": [
+    "AEON MOBILE",
+    "AEON MOBILE(タイプ1)",
+    "AEON MOBILE(タイプ2)",
+    "Application",
+    "AsahiNet LTE",
+    "BIGLOBE(タイプD)",
+    "BIGLOBEモバイル(タイプA)",
+    "DCM",
+    "DTI",
+    "Emergency",
+    "Emergency for SUPL",
+    "FREETEL",
+    "HISモバイル(ドコモ)",
+    "IIJmio",
+    "IIJmio (Type A)",
+    "IIJmio (Type D)",
+    "IIJmio (TypeI)",
+    "IMS",
+    "J:COM MOBILE(Aプラン)",
+    "LINEMO",
+    "LINEモバイル(A)",
+    "LINEモバイル(D)",
+    "LINEモバイル(S)",
+    "LINEモバイル(ベーシック)",
+    "LTE NET",
+    "LTE NET for DATA",
+    "OCN モバイル ONE",
+    "OCN モバイル ONE (LTE)",
+    "OCN モバイル ONE(LTE)",
+    "OCN モバイル ONE(新コース グローバルIP)",
+    "OCN モバイル ONE(新コース プライベートIP)",
+    "RATEL",
+    "Rakuten",
+    "SBM",
+    "SoftBank (4G/5G)",
+    "SoftBank (jpspir)",
+    "SoftBank (sbm4glte)",
+    "Soracom (soracom.io, 440-10)",
+    "TONE mobile",
+    "Tethering_LTE NET",
+    "Tethering_LTE NET for DATA",
+    "UQ mobile",
+    "Y!mobile (plus.acs.jp.v6)",
+    "Y!mobile (plus.acs.jp.v6, 440-00)",
+    "ahamo (spmode.ne.jp)",
+    "au(5G NET for DATA)",
+    "au(5G NET)",
+    "au(LTE NET for DATA)",
+    "au(LTE NET)",
+    "b-mobile for Nexus",
+    "b-mobile(ソフトバンク)",
+    "b-mobile(ドコモ)",
+    "docomo",
+    "lte_ims",
+    "mineo(Sプラン)",
+    "mineo(auプラン)",
+    "mineo(ドコモプラン)",
+    "mopera U",
+    "nifty(LTE)",
+    "nuromobile(A)",
+    "nuromobile(D)",
+    "nuromobile(S)",
+    "povo2.0",
+    "sp-mode",
+    "vmobile.jp",
+    "ドコモ(mopera)",
+    "ドコモ(spモード)",
+    "乐天 Rakuten (rakuten.jp)",
+    "乐天 Rakuten (旧 440-51 / a.rmobile.jp)",
+    "日本通信SIM",
+    "楽天(rakuten.jp)"
+   ]
+  },
+  {
+   "mcc": "441",
+   "region": "日本",
+   "entries": 8,
+   "mncs": [
+    "01",
+    "200"
+   ],
+   "added": 8,
+   "carriers": [
+    "IMS",
+    "SBM",
+    "SoftBank (4G/5G)",
+    "SoftBank (jpspir)",
+    "SoftBank (sbm4glte)",
+    "Soracom (soracom.io)"
+   ]
+  },
+  {
+   "mcc": "450",
+   "region": "韩国",
+   "entries": 47,
+   "mncs": [
+    "02",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "11",
+    "12"
+   ],
+   "added": 47,
+   "carriers": [
+    "KT",
+    "KT IA",
+    "KT IMS",
+    "LG U+ IA",
+    "LG U+ IMS",
+    "LG uplus",
+    "LG uplus IMS",
+    "SKT 3G INTERNET",
+    "SKT IA",
+    "SKT IMS",
+    "SKT LTE INTERNET"
+   ]
+  },
+  {
+   "mcc": "452",
+   "region": "越南",
+   "entries": 36,
+   "mncs": [
+    "01",
+    "02",
+    "04",
+    "05",
+    "07",
+    "08",
+    "09"
+   ],
+   "added": 36,
+   "carriers": [
+    "BeeLine VN 3G",
+    "Beeline VN MMS",
+    "Gmobile MMS",
+    "Gmobile-gprs-mms",
+    "Gmobile-wap-gprs",
+    "Gmobile-wap-gprs2",
+    "Mobi-gprs-mms",
+    "Mobi-wap-gprs 1",
+    "Mobi-wap-gprs 2",
+    "Mobifone 3G",
+    "Vietnamobile 3G",
+    "Vietnamobile_GPRS1",
+    "Vietnamobile_GPRS2",
+    "Vietnamobile_GPRS3",
+    "Vietnamobile_MMS",
+    "Viettel",
+    "Viettel 3G",
+    "Viettel IMS",
+    "Viettel MMS",
+    "Viettel-wap-gprs 2",
+    "Vina-gprs-mms",
+    "Vina-wap-gprs",
+    "Vinaphone 3G",
+    "Vinaphone MMS",
+    "Wintel Internet",
+    "e-internet",
+    "e-mms",
+    "e-wap"
+   ]
+  },
+  {
+   "mcc": "525",
+   "region": "新加坡",
+   "entries": 43,
+   "mncs": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11"
+   ],
+   "added": 43,
+   "carriers": [
+    " 亞太電信(APT) (Internet)",
+    "Circles.Life (sunsurf)",
+    "Circles.Life (sunsurf, 525-09)",
+    "M1 IMS",
+    "M1 MMS",
+    "M1 MMS(3G)",
+    "SH Data Postpaid",
+    "SH Data Prepaid",
+    "SH IMS",
+    "SH MMS Postpaid",
+    "SIMBA",
+    "SingTel (PostPaid)",
+    "SingTel (PrePaid)",
+    "Singtel (Postpaid)",
+    "Singtel (Prepaid)",
+    "Singtel IMS",
+    "Sunsurf Mobile",
+    "giga"
+   ]
+  },
+  {
+   "mcc": "502",
+   "region": "马来西亚",
+   "entries": 67,
+   "mncs": [
+    "10",
+    "11",
+    "12",
+    "13",
+    "142",
+    "143",
+    "145",
+    "146",
+    "147",
+    "148",
+    "150",
+    "152",
+    "153",
+    "156",
+    "16",
+    "17",
+    "18",
+    "19"
+   ],
+   "added": 67,
+   "carriers": [
+    "Celcom 2G Internet",
+    "Celcom 2G MMS",
+    "Celcom 3G MMS",
+    "Celcom Internet",
+    "Celcom Internet & MMS",
+    "DiGi GPRS",
+    "DiGi Internet",
+    "DiGi MMS",
+    "Digi",
+    "Maxis 2G Internet",
+    "Maxis 2G MMS",
+    "Maxis 3G Internet",
+    "Maxis 3G MMS",
+    "Maxis 3G WAP GPRS",
+    "Maxis 3g Internet",
+    "Maxis 3g MMS",
+    "Maxis Internet",
+    "Maxis Internet & MMS",
+    "Maxis ims",
+    "Tune Talk (tunetalk)",
+    "Tune Talk (tunetalk, 502-10)",
+    "Tune Talk (tunetalk, host Celcom 502-13)",
+    "Tune Talk (tunetalk, host Celcom 502-19)",
+    "U Mobile Internet",
+    "U Mobile Internet & MMS",
+    "U Mobile MMS",
+    "Unifi",
+    "Xpax",
+    "Xpax MMS",
+    "Yes IMS",
+    "Yes Internet",
+    "celcom",
+    "celcom MMS"
+   ]
+  },
+  {
+   "mcc": "520",
+   "region": "泰国",
+   "entries": 57,
+   "mncs": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "15",
+    "17",
+    "18",
+    "47",
+    "99"
+   ],
+   "added": 57,
+   "carriers": [
+    "AIS GPRS Internet",
+    "AIS IMS",
+    "AIS Internet",
+    "AIS MMS",
+    "CAT3G INTERNET",
+    "CAT3G MMS",
+    "DTAC GPRS WEB",
+    "DTAC MMS",
+    "TOT 3G",
+    "TOT 3G Internet",
+    "TOT 3G MMS",
+    "TOT IMS",
+    "TRUE IMS",
+    "TRUE INTERNET",
+    "TRUE MMS",
+    "TRUE-H INTERNET",
+    "TRUE-H MMS",
+    "True",
+    "True MMS",
+    "TrueMove-H",
+    "TrueMove-H MMS",
+    "dtac IMS",
+    "dtac Internet",
+    "dtac MMS"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "mcc": "454",
+   "region": "中国香港特别行政区",
+   "missing_operational_mncs": [
+    [
+     "11",
+     "China-Hong Kong Telecom"
+    ],
+    [
+     "22",
+     "263 Mobile Communications (HongKong) Limited"
+    ],
+    [
+     "24",
+     "Multibyte Info Technology Ltd"
+    ]
+   ]
+  },
+  {
+   "mcc": "466",
+   "region": "中国台湾地区",
+   "missing_operational_mncs": [
+    [
+     "09",
+     "VMAX"
+    ],
+    [
+     "10",
+     "G1"
+    ],
+    [
+     "12",
+     "Ambit Microsystems"
+    ]
+   ]
+  },
+  {
+   "mcc": "440",
+   "region": "日本",
+   "missing_operational_mncs": [
+    [
+     "05",
+     "Wireless City Planning Inc."
+    ],
+    [
+     "09",
+     "Marubeni Network Solutions Inc."
+    ]
+   ]
+  },
+  {
+   "mcc": "441",
+   "region": "日本",
+   "missing_operational_mncs": [
+    [
+     "00",
+     "Wireless City Planning Inc."
+    ],
+    [
+     "205",
+     "Katch Network Inc."
+    ]
+   ]
+  },
+  {
+   "mcc": "450",
+   "region": "韩国",
+   "missing_operational_mncs": [
+    [
+     "01",
+     "Globalstar Asia Pacific"
+    ]
+   ]
+  },
+  {
+   "mcc": "525",
+   "region": "新加坡",
+   "missing_operational_mncs": [
+    [
+     "12",
+     "Grid"
+    ]
+   ]
+  },
+  {
+   "mcc": "502",
+   "region": "马来西亚",
+   "missing_operational_mncs": [
+    [
+     "157",
+     "Telin"
+    ]
+   ]
+  },
+  {
+   "mcc": "520",
+   "region": "泰国",
+   "missing_operational_mncs": [
+    [
+     "09",
+     "Royal Thai Police"
+    ]
+   ]
+  }
+ ],
+ "note": "Type tokens containing xcap are removed (unsupported by this Android 10 framework); empty-type/xcap-only entries are skipped. Niche MVNOs without public APN data remain uncovered and are listed in gaps."
+}

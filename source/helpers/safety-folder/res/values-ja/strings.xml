@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">安全</string>
+    <string name="folder_title">安全</string>
+    <string name="item_disaster">災害対策機能</string>
+    <string name="item_backup">データお預かり</string>
+    <string name="app_not_found">アプリが見つかりません</string>
+</resources>

@@ -1,0 +1,232 @@
+{
+ "base_entries": 90,
+ "extra_entries": 22,
+ "total_entries": 112,
+ "base90_sha256": "b8358c4e6eaf90dd8d83e56ffdb29329dd8aec085789c8c252b616b7cc415c0b",
+ "output_size": 25262,
+ "extra": [
+  {
+   "carrier": "乐天 Rakuten (rakuten.jp)",
+   "apn": "rakuten.jp",
+   "mcc": "440",
+   "mnc": "11",
+   "type": "default,ia,supl",
+   "protocol": "IPV4V6",
+   "roaming_protocol": "IPV4V6"
+  },
+  {
+   "carrier": "乐天 Rakuten (旧 440-51 / a.rmobile.jp)",
+   "apn": "a.rmobile.jp",
+   "user": "rakuten@vdm",
+   "password": "0000",
+   "authtype": "3",
+   "mcc": "440",
+   "mnc": "51",
+   "type": "default,supl"
+  },
+  {
+   "carrier": "ahamo (spmode.ne.jp)",
+   "apn": "spmode.ne.jp",
+   "mcc": "440",
+   "mnc": "10",
+   "type": "default,ia,supl",
+   "protocol": "IPV4V6",
+   "roaming_protocol": "IPV4V6"
+  },
+  {
+   "carrier": "povo2.0",
+   "apn": "povo.jp",
+   "mcc": "440",
+   "mnc": "51",
+   "type": "default,ia,mms,supl,hipri,fota,cbs",
+   "protocol": "IPV4V6",
+   "roaming_protocol": "IPV4V6"
+  },
+  {
+   "carrier": "IIJmio (Type D)",
+   "apn": "iijmio.jp",
+   "user": "mio@iij",
+   "password": "iij",
+   "authtype": "3",
+   "mcc": "440",
+   "mnc": "10",
+   "type": "default,ia,mms,supl,hipri,fota,cbs"
+  },
+  {
+   "carrier": "IIJmio (Type A)",
+   "apn": "iijmio.jp",
+   "user": "mio@iij",
+   "password": "iij",
+   "authtype": "3",
+   "mcc": "440",
+   "mnc": "51",
+   "type": "default,ia,mms,supl,hipri,fota,cbs"
+  },
+  {
+   "carrier": "SoftBank (4G/5G)",
+   "apn": "plus.4g",
+   "user": "plus",
+   "password": "4g",
+   "authtype": "3",
+   "mcc": "440",
+   "mnc": "20",
+   "mmsc": "http://mms/",
+   "mmsproxy": "andmms.softbank.ne.jp",
+   "mmsport": "8080",
+   "type": "default,ia,mms,supl,hipri,fota,cbs"
+  },
+  {
+   "carrier": "SoftBank (jpspir)",
+   "apn": "jpspir",
+   "user": "sirobit",
+   "password": "amstkoi",
+   "mcc": "440",
+   "mnc": "20",
+   "mmsc": "http://mms/",
+   "mmsproxy": "smilemms.softbank.ne.jp",
+   "mmsport": "8080",
+   "type": "default,supl,mms"
+  },
+  {
+   "carrier": "SoftBank (sbm4glte)",
+   "apn": "sbm4glte",
+   "user": "data",
+   "password": "softbank",
+   "mcc": "440",
+   "mnc": "20",
+   "type": "default,supl"
+  },
+  {
+   "carrier": "LINEMO",
+   "apn": "plus.acs.jp",
+   "user": "lm",
+   "password": "lm",
+   "authtype": "2",
+   "mcc": "440",
+   "mnc": "20",
+   "type": "default,ia,mms,supl,hipri"
+  },
+  {
+   "carrier": "3 HK LTE",
+   "apn": "mobile.lte.three.com.hk",
+   "authtype": "1",
+   "mcc": "454",
+   "mnc": "03",
+   "mmsc": "http://mms.um.three.com.hk:10021/mmsc",
+   "mmsproxy": "172.20.97.116",
+   "mmsport": "8799",
+   "type": "default,mms,supl"
+  },
+  {
+   "carrier": "3 HK",
+   "apn": "mobile.three.com.hk",
+   "authtype": "1",
+   "mcc": "454",
+   "mnc": "03",
+   "mmsc": "http://mms.um.three.com.hk:10021/mmsc",
+   "mmsproxy": "172.20.97.116",
+   "mmsport": "8799",
+   "type": "default,mms,supl,dun"
+  },
+  {
+   "carrier": "3 HK Share",
+   "apn": "share.lte.three.com.hk",
+   "authtype": "1",
+   "mcc": "454",
+   "mnc": "03",
+   "type": "dun"
+  },
+  {
+   "carrier": "3 HK 2G GPRS",
+   "apn": "web-g.three.com.hk",
+   "mcc": "454",
+   "mnc": "04",
+   "proxy": "10.30.3.151",
+   "port": "8080",
+   "type": "default,supl"
+  },
+  {
+   "carrier": "3 HK 2G MMS",
+   "apn": "mms-g.three.com.hk",
+   "mcc": "454",
+   "mnc": "04",
+   "mmsc": "http://10.30.15.51:10021/mmsc",
+   "mmsproxy": "10.30.15.53",
+   "mmsport": "8080",
+   "type": "mms"
+  },
+  {
+   "carrier": "中国电信香港 CTExcel",
+   "apn": "CTExcel",
+   "mcc": "454",
+   "mnc": "31",
+   "type": "default,supl"
+  },
+  {
+   "carrier": "中国电信澳门 CTNet (455-02)",
+   "apn": "ctnet",
+   "authtype": "3",
+   "mcc": "455",
+   "mnc": "02",
+   "type": "default,ia,supl",
+   "protocol": "IPV4V6",
+   "roaming_protocol": "IPV4V6"
+  },
+  {
+   "carrier": "中国电信澳门 IMS (455-02)",
+   "apn": "ims",
+   "authtype": "0",
+   "mcc": "455",
+   "mnc": "02",
+   "type": "ims",
+   "protocol": "IPV4V6",
+   "roaming_protocol": "IPV4V6"
+  },
+  {
+   "carrier": "中国电信澳门 MMS (455-02)",
+   "apn": "ctwap",
+   "authtype": "3",
+   "mcc": "455",
+   "mnc": "02",
+   "mmsc": "http://mmsc.vnet.mobi",
+   "mmsproxy": "10.0.0.200",
+   "mmsport": "80",
+   "type": "mms",
+   "protocol": "IPV4V6",
+   "roaming_protocol": "IPV4V6"
+  },
+  {
+   "carrier": "中国电信澳门 CTNet (455-07)",
+   "apn": "ctnet",
+   "authtype": "3",
+   "mcc": "455",
+   "mnc": "07",
+   "type": "default,ia,supl",
+   "protocol": "IPV4V6",
+   "roaming_protocol": "IPV4V6"
+  },
+  {
+   "carrier": "中国电信澳门 IMS (455-07)",
+   "apn": "ims",
+   "authtype": "0",
+   "mcc": "455",
+   "mnc": "07",
+   "type": "ims",
+   "protocol": "IPV4V6",
+   "roaming_protocol": "IPV4V6"
+  },
+  {
+   "carrier": "中国电信澳门 MMS (455-07)",
+   "apn": "ctwap",
+   "authtype": "3",
+   "mcc": "455",
+   "mnc": "07",
+   "mmsc": "http://mmsc.vnet.mobi",
+   "mmsproxy": "10.0.0.200",
+   "mmsport": "80",
+   "type": "mms",
+   "protocol": "IPV4V6",
+   "roaming_protocol": "IPV4V6"
+  }
+ ]
+}

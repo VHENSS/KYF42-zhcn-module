@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white">
+
+    <ListView
+        android:id="@+id/locale_list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@android:color/white"
+        android:divider="#FFE0E0E0"
+        android:dividerHeight="1dp"
+        android:listSelector="@drawable/list_selector"
+        android:drawSelectorOnTop="false"
+        android:choiceMode="singleChoice"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:clipToPadding="false"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:fadeScrollbars="false"
+        android:scrollbarStyle="outsideOverlay" />
+
+    <TextView
+        android:id="@+id/locale_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFF5F5F5"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="10dp"
+        android:textSize="13sp"
+        android:lineSpacingExtra="2dp"
+        android:textColor="#FF616161"
+        android:gravity="center" />
+</LinearLayout>

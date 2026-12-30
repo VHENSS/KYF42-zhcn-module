@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default UI language: Japanese (matches the stock ja-JP device). -->
+    <string name="app_name">言語</string>
+    <string name="title">言語</string>
+    <string name="selected">選択中</string>
+    <string name="hint">上下キーで選択、決定キーで切り替え\n数字キー 1〜6 で直接切り替え</string>
+    <string name="toast_changed">言語を切り替えました</string>
+    <string name="toast_same">現在の言語です</string>
+    <string name="toast_failed">言語を切り替えできませんでした</string>
+
+    <!--
+      Native option names: never translated, shown in the picker verbatim.
+      Simplified Chinese uses "中国大陆"; all three Traditional Chinese entries
+      must keep "中國" and full-width parentheses.
+    -->
+    <string name="locale_ja" translatable="false">日本語</string>
+    <string name="locale_zh_cn" translatable="false">简体中文（中国大陆）</string>
+    <string name="locale_zh_tw" translatable="false">繁體中文（中國台灣）</string>
+    <string name="locale_zh_hk" translatable="false">繁體中文（中國香港）</string>
+    <string name="locale_zh_mo" translatable="false">繁體中文（中國澳門）</string>
+    <string name="locale_en" translatable="false">English</string>
+</resources>

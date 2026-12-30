@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.kyf42.locale"
+    android:versionCode="2"
+    android:versionName="2.0-v4">
+
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="29" />
+
+    <!--
+      Keep the exact v3 permission set.  The product privapp allowlist
+      (out/helpers/privapp-permissions-kyf42-locale.xml) and the optional
+      hidden-API whitelist are keyed to org.kyf42.locale.  Adding another
+      privileged permission without updating the allowlist can prevent boot
+      because ro.control_privapp_permissions=enforce on KYF42.
+    -->
+    <uses-permission android:name="android.permission.CHANGE_CONFIGURATION" />
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+
+    <!--
+      android:usesNonSdkApi="true" plus the privileged product install keeps
+      hidden-API enforcement disabled so the single reflection call to
+      com.android.internal.app.LocalePicker.updateLocales(LocaleList) works on
+      Android 10.  No sharedUserId, no launcher entry; the NFP phone_language
+      row RRO starts LocalePickerActivity explicitly.
+    -->
+    <application
+        android:allowBackup="false"
+        android:extractNativeLibs="false"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/LocalePickerTheme"
+        android:usesNonSdkApi="true">
+
+        <activity
+            android:name="org.kyf42.locale.LocalePickerActivity"
+            android:configChanges="locale|layoutDirection"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:label="@string/title"
+            android:launchMode="singleTop" />
+    </application>
+</manifest>

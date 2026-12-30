@@ -1,0 +1,12 @@
+# KYF42 au 精简 · 核心停用清单（与 KYF42-zhcn-v4-adb-tools 的 CORE_PACKAGES 一致）
+# 1 行 1 个包名；以 # 开头的行为注释。
+com.kddi.selfcare.client
+com.kddi.selfcare.external
+jp.co.optim.oru
+com.au.android.safetynavi.client
+com.trendmicro.tmmssuite.oemkddi.jp
+com.tobila.tobilaphone.mobile.android.au
+com.kddi.afp.safetyaccess
+com.navitime.local.audrive
+com.navitime.local.naviwalk
+com.kddi.android.au_wifi_connect_f
