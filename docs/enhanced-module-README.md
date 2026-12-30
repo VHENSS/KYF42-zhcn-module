@@ -6,7 +6,7 @@
 
 | 文件 | 大小（字节） | SHA-256 |
 |---|---:|---|
-| [`KYF42-zhcn-V1-full-35garaho-module.zip`](</Users/vhenss/Downloads/kyf42_full3814kaihatsu/35Garaho-work/out/modules-enhanced/KYF42-zhcn-V1-full-35garaho-module.zip>) | 19,411,826 | `59ecbed99aac92cba36689e48ac90d13abb669c2406b6cb232dd69e0adb2ae6c` |
+| [`KYF42-zhcn-V1-full-35garaho-module.zip`](https://github.com/VHENSS/KYF42-zhcn-module/releases/download/v1-enhanced/KYF42-zhcn-V1-full-35garaho-module.zip) | 19,411,826 | `59ecbed99aac92cba36689e48ac90d13abb669c2406b6cb232dd69e0adb2ae6c` |
 
 - 基础：第 4 层完整模块（`f04025d13462398c4471dbf8b97516d1f92713aed55530bde7e3033ab813b2f3`，13,935,087 B）
 - 新增：`system/product/app/35Garaho/35Garaho.apk`（SHA-256 `4b475f4a31409f1861f16264a8eb31cc92d7eaa6021a2e2d0821a8d4d25dbcc8`，原签名未改）
