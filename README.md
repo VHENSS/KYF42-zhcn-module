@@ -8,6 +8,8 @@
 
 ## 下载（主模块）
 
+> GitHub Release（推荐下载）：[`v1`](https://github.com/VHENSS/KYF42-zhcn-module/releases/tag/v1)。Release 附件与下方 `modules/` 中文件逐字节相同。
+
 | 层 | 文件 | 字节 | SHA-256 |
 |---|---|---:|---|
 | L1 仅汉化 | [`KYF42-zhcn-V1-zh-only-module.zip`](modules/KYF42-zhcn-V1-zh-only-module.zip) | 3,314,715 | `0293ca38edf63e7b57480df9830b8abbb7b4c087a1d665e2842e7961f921324e` |
